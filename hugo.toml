@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "News Photo Authenticity"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Check a photo that is going around before you share it."
